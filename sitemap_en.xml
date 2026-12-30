@@ -1,7 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://krsim.net/</loc><lastmod>2026-01-14T13:47:21+00:00</lastmod><changefreq>daily</changefreq><priority>1.0000</priority></url>
-  <url><loc>https://krsim.net/page/comparison</loc><lastmod>2026-01-14T16:48:00+00:00</lastmod><changefreq>daily</changefreq><priority>0.8000</priority></url>
   <url><loc>https://krsim.net/category/esim-usim-wifi/57/</loc><lastmod>2026-01-14T16:48:00+00:00</lastmod><changefreq>daily</changefreq><priority>0.8000</priority></url>
   <url><loc>https://krsim.net/page/trouble.html</loc><lastmod>2026-01-14T16:48:00+00:00</lastmod><changefreq>daily</changefreq><priority>0.8000</priority></url>
   <url><loc>https://krsim.net/esimreg</loc><lastmod>2026-01-14T16:48:00+00:00</lastmod><changefreq>daily</changefreq><priority>0.8000</priority></url>
